@@ -1,28 +1,42 @@
 {
- "date": "2026-12-05T17:51:07.806383+05:30",
- "label": "Saturday, 5 December 2026",
- "sources": "The Hindu",
+ "date": "2026-12-06T17:48:40.082412+05:30",
+ "label": "Sunday, 6 December 2026",
+ "sources": "Indian Express · The Hindu",
  "news": [
   {
-   "h": "Five-judge Supreme Court Bench to hear on December 8 pleas challenging 2023 law on CEC, EC appointments",
-   "catch": "The batch of pleas has challenged the constitutional validity of the provisions of the 2023 Act, which excludes the CJI from the selection panel for appointing election commissioners and chief election commissioners",
-   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
+   "h": "Anti-corruption inquiry against Gyanesh Kumar: Crime Branch to record statement of complainant",
+   "catch": "CB probe will run parallel to the ongoing inquiry by Vigilance and Anti-Corruption Bureau into the 20-year-old corruption allegations against the Chief Election Commissioner when he was the State’s Public Works Department Secretary",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece"
+   "url": "https://www.thehindu.com/news/national/kerala/anti-corruption-inquiry-against-gyanesh-kumar-crime-branch-to-record-statement-of-complainant/article71783442.ece"
   },
   {
-   "h": "Will future disqualification nullify the Delimitation Bill? | Explained",
-   "catch": "The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with one abstention",
+   "h": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+   "catch": "Hasan's lawyers spent his final hours on a series of appeals, including one that the U.S. Supreme Court denied about 10 minutes before the execution was scheduled to happen",
    "why": "Constitutional law: which Article, which court, and what the ruling changes.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece"
+   "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece"
   },
   {
-   "h": "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
-   "catch": "Justice T. Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty",
+   "h": "Babri mosque emotion: West Bengal may see Muslim Chief Minister or Deputy CM: Humayun Kabir",
+   "catch": "Humayun Kabir said that his outfit would contest 182 seats in alliance with AIMIM and could emerge as a decisive player in government formation if the verdict produces a fractured mandate",
    "why": "Constitutional law: which Article, which court, and what the ruling changes.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/telangana/examine-ou-ps-cctv-footage-to-ascertain-custodial-torture-allegations-telangana-hc-to-hyderabad-police/article71777952.ece"
+   "url": "https://www.thehindu.com/elections/west-bengal-assembly/babri-mosque-emotion-west-bengal-may-see-muslim-chief-minister-or-deputy-cm-humayun-kabir/article70764505.ece"
+  },
+  {
+   "h": "BJP Lok Sabha MP and Calcutta High Court ex-judge Abhijit Gangopadhyay dies in Delhi",
+   "catch": "BJP Lok Sabha MP and Calcutta High Court ex-judge Abhijit Gangopadhyay dies in Delhi",
+   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/abhijit-gangopadhyay-bjp-lok-sabha-mp-and-calcutta-high-court-ex-judge-dead-10985792/"
+  },
+  {
+   "h": "Maharashtra to ratify delimitation Bill in Winter Session From December 7",
+   "catch": "Maharashtra to ratify delimitation Bill in Winter Session From December 7",
+   "why": "How a law is made, and which list or Article it draws its power from.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/maharashtra-winter-session-nagpur-delimitation-bill-ratification-432-mlas-72-mps-10993806/"
   }
  ],
  "quiz": [
