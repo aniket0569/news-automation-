@@ -1,28 +1,42 @@
 {
- "date": "2026-12-13T23:38:27.107547+05:30",
- "label": "Sunday, 13 December 2026",
- "sources": "The Hindu",
+ "date": "2026-12-15T01:17:35.563965+05:30",
+ "label": "Tuesday, 15 December 2026",
+ "sources": "Indian Express · The Hindu",
  "news": [
   {
-   "h": "Tata Sons submits listing plan schedule to RBI, says will comply with directive in 180 days post AGM nod",
-   "catch": "The company said the resolution of the board approving the implementation plan and its submission to RBI are subject to the outcome of the suit pending before the Bombay High Court, and approval of its shareholders in the Annual General Meeting (AGM)",
+   "h": "Challenge to constitutional amendment, new Delimitation Law reaches Supreme Court",
+   "catch": "Petition questions linking women’s reservation in Parliament and State Assemblies with a compulsory 50% increase in the strength of every legislative body",
    "why": "Constitutional law: which Article, which court, and what the ruling changes.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/business/Industry/tata-sons-submits-listing-plan-schedule-to-rbisays-to-comply-with-directive-in-180-days-post-agm-nod/article71803409.ece"
+   "url": "https://www.thehindu.com/news/national/challenge-to-constitutional-amendment-new-delimitation-law-reaches-supreme-court/article71815359.ece"
   },
   {
-   "h": "Govt. brings down appeal period for land owners aggrieved by resurvey",
-   "catch": "Telangana Survey and Boundaries Act amended through ordinance in this direction",
-   "why": "How a law is made, and which list or Article it draws its power from.",
+   "h": "Volkswagen loses Indian court fight over record $1.2 billion tax bill",
+   "catch": "In its ruling, the Bombay High Court said tax authorities should ‌proceed against Volkswagen according to procedure, in a dispute which the carmaker has described as a matter of “life and death” for ‌its India business",
+   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/telangana/govt-brings-down-appeal-period-for-land-owners-aggrieved-by-resurvey/article71810418.ece"
+   "url": "https://www.thehindu.com/business/volkswagen-loses-indian-court-fight-over-record-12-billion-tax-bill/article71815347.ece"
   },
   {
-   "h": "Congress-aligned FUEO welcomes Private Universities Bill",
-   "catch": "Congress-aligned FUEO welcomes Private Universities Bill",
-   "why": "How a law is made, and which list or Article it draws its power from.",
+   "h": "Supreme Court proposes ex-CJI as sole arbitrator to resolve ₹1 lakh crore Kalyani inheritance dispute as mediation fails",
+   "catch": "On November 23, the Supreme Court was informed that mediation, by former apex court judge Justice L. Nageswara Rao, to resolve the inheritance dispute has failed",
+   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/congress-aligned-fueo-welcomes-private-universities-bill/article71811338.ece"
+   "url": "https://www.thehindu.com/news/national/sc-proposes-ex-cji-as-sole-arbitrator-to-resolve-1-lakh-crore-kalyani-inheritance-dispute-as-mediation-fails/article71813725.ece"
+  },
+  {
+   "h": "UP CM Kamal Yojana: How to apply, eligibility, documents and benefits",
+   "catch": "UP CM Kamal Yojana: How to apply, eligibility, documents and benefits",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/yogi-adityanath-launches-cm-kamal-yojana-for-women-entrepreneurs-how-to-apply-online-documents-required-procedure-timeline-features-11005512/"
+  },
+  {
+   "h": "‘Great conversations’: PM Modi meets Trump, Xi Jinping at G20 Summit",
+   "catch": "‘Great conversations’: PM Modi meets Trump, Xi Jinping at G20 Summit",
+   "why": "International law and institutions: membership, mandate, and obligation.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/donald-trump-meet-pm-narendra-modi-g20-white-house-official-11005550/"
   }
  ],
  "quiz": [
