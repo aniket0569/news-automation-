@@ -1,140 +1,140 @@
 {
- "date": "2026-12-23T16:05:48.689787+05:30",
- "label": "Wednesday, 23 December 2026",
+ "date": "2026-12-24T16:15:45.998178+05:30",
+ "label": "Thursday, 24 December 2026",
  "sources": "The Hindu",
  "news": [
   {
-   "h": "Parliament Winter Session Day 3 LIVE updates: Govt refutes under-reporting of Asansol mining victims",
-   "catch": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
+   "h": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha passes three GST (Amendment) Bills",
+   "catch": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
    "why": "How a law is made, and which list or Article it draws its power from.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece"
+   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
   },
   {
-   "h": "Bid to defame ‘demolished’: Congress shares 1982 The Hindu news report on Sonia Gandhi’s name deletion from voter roll",
-   "catch": "The Opposition party also said Prime Minister Narendra Modi and Home Minister Amit Shah owe Congress Parliamentary Party chairperson Sonia Gandhi and the nation an apology",
+   "h": "Government intensifies efforts to identify new sources of revenue ahead of budget 2027-28",
+   "catch": "Budget likely to feature new schemes, to focus on implementing assurances given earlier",
+   "why": "Economy: the policy instrument, the body that sets it, and the direction of the number.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/telangana/government-intensifies-efforts-to-identify-new-sources-of-revenue-ahead-of-budget-2027-28/article71852190.ece"
+  },
+  {
+   "h": "MPs felicitate PM Modi for women’s quota law, trade deals at NDA meet; all hail his leadership",
+   "catch": "BJP president Nitin Nabin, Union Home Minister Amit Shah, Defence Minister Rajnath Singh, other Union Ministers and MPs belonging to NDA partners from both the Lok Sabha and the Rajya Sabha attended the meeting",
    "why": "How a law is made, and which list or Article it draws its power from.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/bid-to-defame-demolished-congress-shares-1982-news-report-on-sonia-gandhis-name-deletion-from-voter-roll/article71847619.ece"
-  },
-  {
-   "h": "Keralam Cabinet sanctions ₹43.03 crore for payment of ‘pravasi pension’",
-   "catch": "Cabinet approves establishment of seven special courts for SC/ST. Decision taken to form ‘Special Land Acquisition Unit’ for speedy acquisition of land for development linked to Vizhinjam port, says Satheesan",
-   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
-   "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/keralam-cabinet-sanctions-4303-crore-for-payment-of-pravasi-pension/article71848133.ece"
+   "url": "https://www.thehindu.com/news/national/pm-modi-nda-parliamentary-meeting-felicitation-women-bill-trade-deals/article71851951.ece"
   }
  ],
  "quiz": [
   {
-   "q": "Who took charge as the Chief of Defence Staff in May 2026?",
+   "q": "At its meeting in October 2026, the Monetary Policy Committee raised the repo rate by 25 basis points to:",
    "o": [
-    "General Dhiraj Seth",
-    "General N. S. Raja Subramani",
-    "Admiral Krishna Swaminathan",
-    "Air Chief Marshal Ashutosh Dixit"
+    "5.25 per cent",
+    "5.50 per cent",
+    "6.00 per cent",
+    "6.50 per cent"
    ],
    "a": 1,
-   "e": "General N. S. Raja Subramani became the third CDS on 31 May 2026; General Dhiraj Seth took over as Army chief on 30 June."
+   "e": "The 63rd MPC meeting, held from 5 to 7 October 2026, raised the repo rate to 5.50 per cent - the first increase in nearly four years."
   },
   {
-   "q": "Who was appointed Chief of the Air Staff in October 2026?",
+   "q": "What stance did the Monetary Policy Committee adopt in October 2026?",
    "o": [
-    "Air Chief Marshal A. P. Singh",
-    "Air Chief Marshal V. R. Chaudhari",
-    "Air Chief Marshal Ashutosh Dixit",
-    "Air Marshal R. K. S. Bhadauria"
+    "Accommodative",
+    "Neutral",
+    "Calibrated tightening",
+    "Withdrawal of accommodation"
    ],
    "a": 2,
-   "e": "Air Chief Marshal Ashutosh Dixit took charge as the 29th Chief of the Air Staff on 31 October 2026, succeeding Air Chief Marshal A. P. Singh."
+   "e": "The Committee changed its stance to 'calibrated tightening', having previously held a neutral stance."
   },
   {
-   "q": "Who is the Chief of the Naval Staff, who took charge on 31 May 2026?",
+   "q": "Following the October 2026 decision, the Standing Deposit Facility rate stands at:",
    "o": [
-    "Admiral Krishna Swaminathan",
-    "Admiral R. Hari Kumar",
-    "Admiral Karambir Singh",
-    "Admiral Dinesh K. Tripathi"
+    "5.00 per cent",
+    "5.25 per cent",
+    "5.50 per cent",
+    "5.75 per cent"
    ],
-   "a": 0,
-   "e": "Admiral Krishna Swaminathan took over as the 27th Chief of the Naval Staff on 31 May 2026, the same day as the new CDS."
+   "a": 1,
+   "e": "The SDF rate is set 25 basis points below the repo rate, at 5.25 per cent, while the MSF rate and Bank Rate stand at 5.75 per cent."
   },
   {
-   "q": "Who is the Chief of the Army Staff of India?",
+   "q": "Real GDP growth in the first quarter of 2026-27, as estimated by the National Statistical Office, was:",
    "o": [
-    "General Upendra Dwivedi",
-    "General Manoj Pande",
-    "General Dhiraj Seth",
-    "General M. M. Naravane"
+    "6.5 per cent",
+    "7.1 per cent",
+    "7.8 per cent",
+    "8.2 per cent"
    ],
    "a": 2,
-   "e": "General Dhiraj Seth took charge as the 31st Chief of the Army Staff on 30 June 2026."
+   "e": "Q1 of 2026-27 recorded 7.8 per cent growth, higher than expected, as noted in the October 2026 monetary policy statement."
   },
   {
-   "q": "Who is the Chief Justice of India?",
+   "q": "In October 2026 the RBI projected GDP growth for 2026-27 at:",
    "o": [
-    "Justice Sanjiv Khanna",
-    "Justice B. R. Gavai",
-    "Justice Surya Kant",
-    "Justice Hrishikesh Roy"
+    "6.5 per cent",
+    "6.8 per cent",
+    "7.1 per cent",
+    "7.6 per cent"
    ],
    "a": 2,
-   "e": "Justice Surya Kant is the 53rd Chief Justice of India, having taken office in November 2025."
+   "e": "The projection for 2026-27 was raised to 7.1 per cent, reflecting strong net exports, government consumption and investment."
   },
   {
-   "q": "Who is the Governor of the Reserve Bank of India?",
+   "q": "India's foreign exchange reserves stood at approximately which level in early October 2026?",
    "o": [
-    "Shaktikanta Das",
-    "Sanjay Malhotra",
-    "Urjit Patel",
-    "Michael Patra"
-   ],
-   "a": 1,
-   "e": "Sanjay Malhotra is the 26th Governor of the RBI and chairs the Monetary Policy Committee."
-  },
-  {
-   "q": "Who is the Chief Election Commissioner of India?",
-   "o": [
-    "Rajiv Kumar",
-    "Gyanesh Kumar",
-    "Sukhbir Singh Sandhu",
-    "Anup Chandra Pandey"
-   ],
-   "a": 1,
-   "e": "Gyanesh Kumar is the 26th Chief Election Commissioner. The Election Commission conducts elections to Parliament, State legislatures and the offices of President and Vice-President."
-  },
-  {
-   "q": "The Sixteenth Finance Commission, whose recommendations were accepted in the 2026-27 Budget, is chaired by:",
-   "o": [
-    "N. K. Singh",
-    "Arvind Panagariya",
-    "Y. V. Reddy",
-    "Vijay Kelkar"
-   ],
-   "a": 1,
-   "e": "Arvind Panagariya chairs the Sixteenth Finance Commission, which recommended retaining the States' vertical share of central taxes at 41 per cent."
-  },
-  {
-   "q": "In the 2026 Assembly elections, who became the first Bharatiya Janata Party Chief Minister of West Bengal?",
-   "o": [
-    "Dilip Ghosh",
-    "Suvendu Adhikari",
-    "Sukanta Majumdar",
-    "Mithun Chakraborty"
-   ],
-   "a": 1,
-   "e": "Suvendu Adhikari was sworn in on 9 May 2026 after the BJP won 207 of the 294 seats, ending Trinamool Congress rule since 2011."
-  },
-  {
-   "q": "Who became Chief Minister of Tamil Nadu in May 2026?",
-   "o": [
-    "M. K. Stalin",
-    "Edappadi K. Palaniswami",
-    "C. Joseph Vijay",
-    "Udhayanidhi Stalin"
+    "USD 634 billion",
+    "USD 684 billion",
+    "USD 734 billion",
+    "USD 834 billion"
    ],
    "a": 2,
-   "e": "Actor-politician C. Joseph Vijay of the Tamilaga Vettri Kazhagam was sworn in on 10 May 2026 after his party won 108 seats in the 234-member Assembly."
+   "e": "Reserves were about USD 734.6 billion as on 2 October 2026, having peaked at about USD 785.7 billion in early September."
+  },
+  {
+   "q": "The fiscal deficit in the Budget Estimates for 2026-27 was placed at:",
+   "o": [
+    "4.0 per cent of GDP",
+    "4.3 per cent of GDP",
+    "4.4 per cent of GDP",
+    "4.9 per cent of GDP"
+   ],
+   "a": 1,
+   "e": "The fiscal deficit was estimated at 4.3 per cent of GDP for 2026-27, against 4.4 per cent in the Revised Estimates for 2025-26."
+  },
+  {
+   "q": "Public capital expenditure in the 2026-27 Budget was raised to:",
+   "o": [
+    "Rs. 10.2 lakh crore",
+    "Rs. 11.2 lakh crore",
+    "Rs. 12.2 lakh crore",
+    "Rs. 13.5 lakh crore"
+   ],
+   "a": 2,
+   "e": "Public capex was increased to Rs. 12.2 lakh crore for FY 2026-27, from Rs. 11.2 lakh crore in the 2025-26 Budget Estimates."
+  },
+  {
+   "q": "The debt-to-GDP ratio estimated in the 2026-27 Budget, against which the government has set a glide path, is:",
+   "o": [
+    "50.1 per cent",
+    "53.4 per cent",
+    "55.6 per cent",
+    "58.2 per cent"
+   ],
+   "a": 2,
+   "e": "Debt was estimated at 55.6 per cent of GDP for 2026-27, with a target of 50 plus or minus 1 per cent by 2030-31."
+  },
+  {
+   "q": "The 2026-27 Budget retained the States' vertical share of central taxes at:",
+   "o": [
+    "32 per cent",
+    "41 per cent",
+    "42 per cent",
+    "45 per cent"
+   ],
+   "a": 1,
+   "e": "On the Sixteenth Finance Commission's recommendation, the vertical devolution share was retained at 41 per cent."
   }
  ]
 }
