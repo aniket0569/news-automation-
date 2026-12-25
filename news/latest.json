@@ -1,140 +1,140 @@
 {
- "date": "2026-12-24T16:15:45.998178+05:30",
- "label": "Thursday, 24 December 2026",
+ "date": "2026-12-25T16:24:05.613855+05:30",
+ "label": "Friday, 25 December 2026",
  "sources": "The Hindu",
  "news": [
   {
-   "h": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha passes three GST (Amendment) Bills",
-   "catch": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
-   "why": "How a law is made, and which list or Article it draws its power from.",
+   "h": "Bondada bags ₹5,601 cr order for BharatNet Phase-III project in Gujarat",
+   "catch": "The project comprises comprehensive scope of activities, including survey, design, supply, installation, testing, commissioning, operations and maintenance of BharatNet infrastructure across Gujarat",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
+   "url": "https://www.thehindu.com/business/Industry/bondada-bags-5601-cr-order-for-bharatnet-phase-iii-project-in-gujarat/article71853256.ece"
   },
   {
-   "h": "Government intensifies efforts to identify new sources of revenue ahead of budget 2027-28",
-   "catch": "Budget likely to feature new schemes, to focus on implementing assurances given earlier",
-   "why": "Economy: the policy instrument, the body that sets it, and the direction of the number.",
+   "h": "Goa Assembly polls 2027: Centre notifies 1.33 lakh ST population under new reservation law",
+   "catch": "The Centre has notified Goa’s 2001 Census figures for Scheduled Tribes, placing the community’s population at 1.33 lakh, or 9.9% of the State’s population. The notification is a key step towards reserving seats for Scheduled Tribes in the Goa Legislative Assembly ahead of the 2027 elections.",
+   "why": "The electoral machinery: who conducts it, and under which power.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/telangana/government-intensifies-efforts-to-identify-new-sources-of-revenue-ahead-of-budget-2027-28/article71852190.ece"
+   "url": "https://www.thehindu.com/videos/goa-assembly-polls-2027-centre-notifies-133-lakh-st-population-under-new-reservation-law/article71856195.ece"
   },
   {
-   "h": "MPs felicitate PM Modi for women’s quota law, trade deals at NDA meet; all hail his leadership",
-   "catch": "BJP president Nitin Nabin, Union Home Minister Amit Shah, Defence Minister Rajnath Singh, other Union Ministers and MPs belonging to NDA partners from both the Lok Sabha and the Rajya Sabha attended the meeting",
+   "h": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+   "catch": "Japan’s Cabinet has approved a record defense budget of more than $82.8 billion for the coming year, focusing on drones and stealth capabilities",
    "why": "How a law is made, and which list or Article it draws its power from.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/pm-modi-nda-parliamentary-meeting-felicitation-women-bill-trade-deals/article71851951.ece"
+   "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece"
   }
  ],
  "quiz": [
   {
-   "q": "At its meeting in October 2026, the Monetary Policy Committee raised the repo rate by 25 basis points to:",
+   "q": "Phase I of Noida International Airport was inaugurated in March 2026 at:",
    "o": [
-    "5.25 per cent",
-    "5.50 per cent",
-    "6.00 per cent",
-    "6.50 per cent"
+    "Jewar",
+    "Kushinagar",
+    "Hindon",
+    "Sarsawa"
+   ],
+   "a": 0,
+   "e": "The airport at Jewar in Uttar Pradesh was inaugurated on 28 March 2026, taking the State to seventeen airports."
+  },
+  {
+   "q": "The Delhi-Meerut Namo Bharat corridor was inaugurated in full in February 2026. Its length is:",
+   "o": [
+    "62 km",
+    "82 km",
+    "102 km",
+    "122 km"
    ],
    "a": 1,
-   "e": "The 63rd MPC meeting, held from 5 to 7 October 2026, raised the repo rate to 5.50 per cent - the first increase in nearly four years."
+   "e": "The 82 km Regional Rapid Transit System corridor connects Delhi with Meerut, cutting the journey to under an hour."
   },
   {
-   "q": "What stance did the Monetary Policy Committee adopt in October 2026?",
+   "q": "The Namo Bharat trains on the Delhi-Meerut corridor are designed for a top speed of:",
    "o": [
-    "Accommodative",
-    "Neutral",
-    "Calibrated tightening",
-    "Withdrawal of accommodation"
+    "120 km per hour",
+    "160 km per hour",
+    "180 km per hour",
+    "220 km per hour"
    ],
    "a": 2,
-   "e": "The Committee changed its stance to 'calibrated tightening', having previously held a neutral stance."
+   "e": "The RRTS rolling stock is designed for 180 km per hour, though services run at lower operational speeds."
   },
   {
-   "q": "Following the October 2026 decision, the Standing Deposit Facility rate stands at:",
+   "q": "What was notable about the Meerut launch in February 2026?",
    "o": [
-    "5.00 per cent",
-    "5.25 per cent",
-    "5.50 per cent",
-    "5.75 per cent"
+    "It was India's first metro in a city without a railway station",
+    "Namo Bharat and Metro services began from a single platform and shared track",
+    "It was India's first driverless metro",
+    "It was the first metro to run entirely on solar power"
    ],
    "a": 1,
-   "e": "The SDF rate is set 25 basis points below the repo rate, at 5.25 per cent, while the MSF rate and Bank Rate stand at 5.75 per cent."
+   "e": "For the first time in India, a rapid rail and a metro service were launched together, running on the same track and station."
   },
   {
-   "q": "Real GDP growth in the first quarter of 2026-27, as estimated by the National Statistical Office, was:",
+   "q": "The Delhi-Meerut RRTS project is financed in part by:",
    "o": [
-    "6.5 per cent",
-    "7.1 per cent",
-    "7.8 per cent",
-    "8.2 per cent"
-   ],
-   "a": 2,
-   "e": "Q1 of 2026-27 recorded 7.8 per cent growth, higher than expected, as noted in the October 2026 monetary policy statement."
-  },
-  {
-   "q": "In October 2026 the RBI projected GDP growth for 2026-27 at:",
-   "o": [
-    "6.5 per cent",
-    "6.8 per cent",
-    "7.1 per cent",
-    "7.6 per cent"
-   ],
-   "a": 2,
-   "e": "The projection for 2026-27 was raised to 7.1 per cent, reflecting strong net exports, government consumption and investment."
-  },
-  {
-   "q": "India's foreign exchange reserves stood at approximately which level in early October 2026?",
-   "o": [
-    "USD 634 billion",
-    "USD 684 billion",
-    "USD 734 billion",
-    "USD 834 billion"
-   ],
-   "a": 2,
-   "e": "Reserves were about USD 734.6 billion as on 2 October 2026, having peaked at about USD 785.7 billion in early September."
-  },
-  {
-   "q": "The fiscal deficit in the Budget Estimates for 2026-27 was placed at:",
-   "o": [
-    "4.0 per cent of GDP",
-    "4.3 per cent of GDP",
-    "4.4 per cent of GDP",
-    "4.9 per cent of GDP"
+    "the World Bank",
+    "the New Development Bank",
+    "the Asian Development Bank",
+    "the International Monetary Fund"
    ],
    "a": 1,
-   "e": "The fiscal deficit was estimated at 4.3 per cent of GDP for 2026-27, against 4.4 per cent in the Revised Estimates for 2025-26."
+   "e": "The New Development Bank, the BRICS institution, financed the Delhi-Ghaziabad-Meerut RRTS."
   },
   {
-   "q": "Public capital expenditure in the 2026-27 Budget was raised to:",
+   "q": "The first Vande Bharat Sleeper service, launched in January 2026, ran between:",
    "o": [
-    "Rs. 10.2 lakh crore",
-    "Rs. 11.2 lakh crore",
-    "Rs. 12.2 lakh crore",
-    "Rs. 13.5 lakh crore"
+    "Howrah and Guwahati",
+    "Delhi and Mumbai",
+    "Chennai and Bengaluru",
+    "Pune and Nagpur"
+   ],
+   "a": 0,
+   "e": "The first sleeper service ran on the Howrah-Guwahati route, flagged off in January 2026."
+  },
+  {
+   "q": "The Vande Bharat Sleeper service flagged off on 1 November 2026 connects:",
+   "o": [
+    "Bengaluru and Mumbai",
+    "Delhi and Kolkata",
+    "Hyderabad and Chennai",
+    "Ahmedabad and Pune"
+   ],
+   "a": 0,
+   "e": "The SMVT Bengaluru to CSMT Mumbai service was flagged off on 1 November 2026, after the Varanasi-New Delhi run."
+  },
+  {
+   "q": "By March 2026, the share of India's broad-gauge railway network that had been electrified stood at:",
+   "o": [
+    "about half",
+    "two-thirds",
+    "99.6 per cent",
+    "100 per cent"
    ],
    "a": 2,
-   "e": "Public capex was increased to Rs. 12.2 lakh crore for FY 2026-27, from Rs. 11.2 lakh crore in the 2025-26 Budget Estimates."
+   "e": "Electrification reached 99.6 per cent of the broad-gauge network by March 2026, up from about a fifth before 2014."
   },
   {
-   "q": "The debt-to-GDP ratio estimated in the 2026-27 Budget, against which the government has set a glide path, is:",
+   "q": "The Modified UDAN scheme launched in 2026 aims to connect:",
    "o": [
-    "50.1 per cent",
-    "53.4 per cent",
-    "55.6 per cent",
-    "58.2 per cent"
+    "50 new destinations",
+    "80 new destinations",
+    "120 new destinations",
+    "200 new destinations"
    ],
    "a": 2,
-   "e": "Debt was estimated at 55.6 per cent of GDP for 2026-27, with a target of 50 plus or minus 1 per cent by 2030-31."
+   "e": "The revamped regional connectivity scheme targets 120 new destinations, building on 665 existing routes."
   },
   {
-   "q": "The 2026-27 Budget retained the States' vertical share of central taxes at:",
+   "q": "Digi Yatra, the facial-recognition based passenger system, was operational in 2026 at:",
    "o": [
-    "32 per cent",
-    "41 per cent",
-    "42 per cent",
-    "45 per cent"
+    "12 airports",
+    "24 airports",
+    "38 airports",
+    "60 airports"
    ],
-   "a": 1,
-   "e": "On the Sixteenth Finance Commission's recommendation, the vertical devolution share was retained at 41 per cent."
+   "a": 2,
+   "e": "Digi Yatra was operational at 38 airports by May 2026, having been used by more than nine crore passengers."
   }
  ]
 }

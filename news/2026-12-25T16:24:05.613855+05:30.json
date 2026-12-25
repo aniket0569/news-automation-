@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-25T16:24:05.613855+05:30",
+ "label": "Friday, 25 December 2026",
+ "sources": "The Hindu",
+ "news": [
+  {
+   "h": "Bondada bags ₹5,601 cr order for BharatNet Phase-III project in Gujarat",
+   "catch": "The project comprises comprehensive scope of activities, including survey, design, supply, installation, testing, commissioning, operations and maintenance of BharatNet infrastructure across Gujarat",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/bondada-bags-5601-cr-order-for-bharatnet-phase-iii-project-in-gujarat/article71853256.ece"
+  },
+  {
+   "h": "Goa Assembly polls 2027: Centre notifies 1.33 lakh ST population under new reservation law",
+   "catch": "The Centre has notified Goa’s 2001 Census figures for Scheduled Tribes, placing the community’s population at 1.33 lakh, or 9.9% of the State’s population. The notification is a key step towards reserving seats for Scheduled Tribes in the Goa Legislative Assembly ahead of the 2027 elections.",
+   "why": "The electoral machinery: who conducts it, and under which power.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/videos/goa-assembly-polls-2027-centre-notifies-133-lakh-st-population-under-new-reservation-law/article71856195.ece"
+  },
+  {
+   "h": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+   "catch": "Japan’s Cabinet has approved a record defense budget of more than $82.8 billion for the coming year, focusing on drones and stealth capabilities",
+   "why": "How a law is made, and which list or Article it draws its power from.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Phase I of Noida International Airport was inaugurated in March 2026 at:",
+   "o": [
+    "Jewar",
+    "Kushinagar",
+    "Hindon",
+    "Sarsawa"
+   ],
+   "a": 0,
+   "e": "The airport at Jewar in Uttar Pradesh was inaugurated on 28 March 2026, taking the State to seventeen airports."
+  },
+  {
+   "q": "The Delhi-Meerut Namo Bharat corridor was inaugurated in full in February 2026. Its length is:",
+   "o": [
+    "62 km",
+    "82 km",
+    "102 km",
+    "122 km"
+   ],
+   "a": 1,
+   "e": "The 82 km Regional Rapid Transit System corridor connects Delhi with Meerut, cutting the journey to under an hour."
+  },
+  {
+   "q": "The Namo Bharat trains on the Delhi-Meerut corridor are designed for a top speed of:",
+   "o": [
+    "120 km per hour",
+    "160 km per hour",
+    "180 km per hour",
+    "220 km per hour"
+   ],
+   "a": 2,
+   "e": "The RRTS rolling stock is designed for 180 km per hour, though services run at lower operational speeds."
+  },
+  {
+   "q": "What was notable about the Meerut launch in February 2026?",
+   "o": [
+    "It was India's first metro in a city without a railway station",
+    "Namo Bharat and Metro services began from a single platform and shared track",
+    "It was India's first driverless metro",
+    "It was the first metro to run entirely on solar power"
+   ],
+   "a": 1,
+   "e": "For the first time in India, a rapid rail and a metro service were launched together, running on the same track and station."
+  },
+  {
+   "q": "The Delhi-Meerut RRTS project is financed in part by:",
+   "o": [
+    "the World Bank",
+    "the New Development Bank",
+    "the Asian Development Bank",
+    "the International Monetary Fund"
+   ],
+   "a": 1,
+   "e": "The New Development Bank, the BRICS institution, financed the Delhi-Ghaziabad-Meerut RRTS."
+  },
+  {
+   "q": "The first Vande Bharat Sleeper service, launched in January 2026, ran between:",
+   "o": [
+    "Howrah and Guwahati",
+    "Delhi and Mumbai",
+    "Chennai and Bengaluru",
+    "Pune and Nagpur"
+   ],
+   "a": 0,
+   "e": "The first sleeper service ran on the Howrah-Guwahati route, flagged off in January 2026."
+  },
+  {
+   "q": "The Vande Bharat Sleeper service flagged off on 1 November 2026 connects:",
+   "o": [
+    "Bengaluru and Mumbai",
+    "Delhi and Kolkata",
+    "Hyderabad and Chennai",
+    "Ahmedabad and Pune"
+   ],
+   "a": 0,
+   "e": "The SMVT Bengaluru to CSMT Mumbai service was flagged off on 1 November 2026, after the Varanasi-New Delhi run."
+  },
+  {
+   "q": "By March 2026, the share of India's broad-gauge railway network that had been electrified stood at:",
+   "o": [
+    "about half",
+    "two-thirds",
+    "99.6 per cent",
+    "100 per cent"
+   ],
+   "a": 2,
+   "e": "Electrification reached 99.6 per cent of the broad-gauge network by March 2026, up from about a fifth before 2014."
+  },
+  {
+   "q": "The Modified UDAN scheme launched in 2026 aims to connect:",
+   "o": [
+    "50 new destinations",
+    "80 new destinations",
+    "120 new destinations",
+    "200 new destinations"
+   ],
+   "a": 2,
+   "e": "The revamped regional connectivity scheme targets 120 new destinations, building on 665 existing routes."
+  },
+  {
+   "q": "Digi Yatra, the facial-recognition based passenger system, was operational in 2026 at:",
+   "o": [
+    "12 airports",
+    "24 airports",
+    "38 airports",
+    "60 airports"
+   ],
+   "a": 2,
+   "e": "Digi Yatra was operational at 38 airports by May 2026, having been used by more than nine crore passengers."
+  }
+ ]
+}
