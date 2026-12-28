@@ -1,140 +1,154 @@
 {
- "date": "2026-12-27T16:05:19.162457+05:30",
- "label": "Sunday, 27 December 2026",
- "sources": "The Hindu",
+ "date": "2026-12-28T17:30:15.611955+05:30",
+ "label": "Monday, 28 December 2026",
+ "sources": "Indian Express · The Hindu",
  "news": [
   {
-   "h": "Union government does not maintain data on inter-State transfer of captive elephants, Minister tells Rajya Sabha",
-   "catch": "The Minister said the transfer of captive elephants was regulated under the Wildlife (Protection) Act, 1972, and the Captive Elephant (Transfer or Transport) Rules, 2024",
+   "h": "Conversions and reservation | Explained",
+   "catch": "Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt. should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most marginalised",
+   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece"
+  },
+  {
+   "h": "Parliament Winter Session Highlights: Government sets 2027 target for first uncrewed Gaganyaan mission, 2028 for crewed flight",
+   "catch": "Parliament Winter Session Highlights: Government sets 2027 target for first uncrewed Gaganyaan mission, 2028 for crewed flight",
    "why": "How a law is made, and which list or Article it draws its power from.",
-   "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/union-government-does-not-maintain-data-on-inter-state-transfer-of-captive-elephants-minister-tells-rajya-sabha/article71861663.ece"
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/parliament-winter-session-news-live-updates-debate-on-adivasi-gst-delhi-laws-anti-doping-bills-lok-sabha-rajya-sabha-11017397/"
   },
   {
-   "h": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "catch": "Voting is underway in Serbia’s presidential election, with a student movement expected to win",
+   "h": "Radomir Saicic, from chemistry professor to Serbia's President",
+   "catch": "His victory came three months after nationalist leader Aleksandar Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing electoral defeat",
    "why": "Economy: the policy instrument, the body that sets it, and the direction of the number.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+   "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece"
   },
   {
-   "h": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
-   "catch": "Ambuja Cements said it has received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab, raising a tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore",
-   "why": "Economy: the policy instrument, the body that sets it, and the direction of the number.",
+   "h": "Supreme Court in 2026: On finding finality in questions of urgency",
+   "catch": "Disputes evoking the right to vote, be heard, transparency, and peaceful protest remain to be answered authoritatively, though the court briskly handled matters involving compliance with its orders and institutional authority",
+   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece"
+   "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece"
+  },
+  {
+   "h": "Two new railway lines proposed in Jammu region; Final Location Surveys being sanctioned",
+   "catch": "Two new railway lines proposed in Jammu region; Final Location Surveys being sanctioned",
+   "why": "Governance data: which body collects it, and under which statute.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/jammu-two-new-railway-lines-final-location-survey-11023517/"
   }
  ],
  "quiz": [
   {
-   "q": "Which country won the ICC Men's T20 World Cup 2026?",
+   "q": "Who took charge as the Chief of Defence Staff in May 2026?",
    "o": [
-    "Australia",
-    "New Zealand",
-    "India",
-    "South Africa"
+    "General Dhiraj Seth",
+    "General N. S. Raja Subramani",
+    "Admiral Krishna Swaminathan",
+    "Air Chief Marshal Ashutosh Dixit"
    ],
-   "a": 2,
-   "e": "India beat New Zealand in the final at Ahmedabad on 8 March 2026 to win the title for the third time."
+   "a": 1,
+   "e": "General N. S. Raja Subramani became the third CDS on 31 May 2026; General Dhiraj Seth took over as Army chief on 30 June."
   },
   {
-   "q": "India won the 2026 T20 World Cup final by a margin of:",
+   "q": "Who was appointed Chief of the Air Staff in October 2026?",
    "o": [
-    "26 runs",
-    "56 runs",
-    "96 runs",
-    "7 wickets"
+    "Air Chief Marshal A. P. Singh",
+    "Air Chief Marshal V. R. Chaudhari",
+    "Air Chief Marshal Ashutosh Dixit",
+    "Air Marshal R. K. S. Bhadauria"
    ],
    "a": 2,
-   "e": "India made 255 for 5 and bowled New Zealand out for 159, winning by 96 runs at the Narendra Modi Stadium."
+   "e": "Air Chief Marshal Ashutosh Dixit took charge as the 29th Chief of the Air Staff on 31 October 2026, succeeding Air Chief Marshal A. P. Singh."
   },
   {
-   "q": "India's 2026 T20 World Cup win was notable because India became:",
+   "q": "Who is the Chief of the Naval Staff, who took charge on 31 May 2026?",
    "o": [
-    "the first team to win the title at home and the first to defend it",
-    "the first team to win three titles in a row",
-    "the youngest team to win the title",
-    "the first host nation to lose a final"
+    "Admiral Krishna Swaminathan",
+    "Admiral R. Hari Kumar",
+    "Admiral Karambir Singh",
+    "Admiral Dinesh K. Tripathi"
    ],
    "a": 0,
-   "e": "It was India's third T20 world title, and the first time any side had won back-to-back titles and the first win at home."
+   "e": "Admiral Krishna Swaminathan took over as the 27th Chief of the Naval Staff on 31 May 2026, the same day as the new CDS."
   },
   {
-   "q": "The 2026 Asian Games were held in:",
+   "q": "Who is the Chief of the Army Staff of India?",
    "o": [
-    "Hangzhou, China",
-    "Aichi-Nagoya, Japan",
-    "Jakarta, Indonesia",
-    "Doha, Qatar"
-   ],
-   "a": 1,
-   "e": "The 20th Asian Games were held in Aichi-Nagoya, Japan, and closed on 4 October 2026."
-  },
-  {
-   "q": "India finished the 2026 Asian Games with 85 medals, which placed it:",
-   "o": [
-    "second",
-    "third",
-    "fourth",
-    "fifth"
+    "General Upendra Dwivedi",
+    "General Manoj Pande",
+    "General Dhiraj Seth",
+    "General M. M. Naravane"
    ],
    "a": 2,
-   "e": "India finished fourth with 21 golds, 27 silvers and 37 bronzes, its tally 21 short of the 106 won at Hangzhou."
+   "e": "General Dhiraj Seth took charge as the 31st Chief of the Army Staff on 30 June 2026."
   },
   {
-   "q": "India secured fourth place ahead of Uzbekistan because:",
+   "q": "Who is the Chief Justice of India?",
    "o": [
-    "India won more gold medals",
-    "India won more silver medals",
-    "India won the hockey final",
-    "the host nation broke the tie"
+    "Justice Sanjiv Khanna",
+    "Justice B. R. Gavai",
+    "Justice Surya Kant",
+    "Justice Hrishikesh Roy"
    ],
-   "a": 1,
-   "e": "Both countries won 21 golds; India's 27 silvers against Uzbekistan's 25 decided the ranking."
+   "a": 2,
+   "e": "Justice Surya Kant is the 53rd Chief Justice of India, having taken office in November 2025."
   },
   {
-   "q": "India's men's hockey team won the 2026 Asian Games gold by defeating:",
+   "q": "Who is the Governor of the Reserve Bank of India?",
    "o": [
-    "Pakistan",
-    "Malaysia",
-    "South Korea",
-    "Japan"
+    "Shaktikanta Das",
+    "Sanjay Malhotra",
+    "Urjit Patel",
+    "Michael Patra"
    ],
    "a": 1,
-   "e": "India beat Malaysia 5-1 in the final, retaining the title and securing qualification for the Los Angeles 2028 Olympics."
+   "e": "Sanjay Malhotra is the 26th Governor of the RBI and chairs the Monetary Policy Committee."
   },
   {
-   "q": "Which country topped the medal table at the 2026 Asian Games?",
+   "q": "Who is the Chief Election Commissioner of India?",
    "o": [
-    "Japan",
-    "China",
-    "South Korea",
-    "India"
+    "Rajiv Kumar",
+    "Gyanesh Kumar",
+    "Sukhbir Singh Sandhu",
+    "Anup Chandra Pandey"
    ],
    "a": 1,
-   "e": "China topped the table with 341 medals, including 169 golds; host Japan was second with 269 medals."
+   "e": "Gyanesh Kumar is the 26th Chief Election Commissioner. The Election Commission conducts elections to Parliament, State legislatures and the offices of President and Vice-President."
   },
   {
-   "q": "The next edition of the Asian Games, in 2030, will be held in:",
+   "q": "The Sixteenth Finance Commission, whose recommendations were accepted in the 2026-27 Budget, is chaired by:",
    "o": [
-    "Riyadh",
-    "Doha",
-    "Dubai",
-    "Bangkok"
+    "N. K. Singh",
+    "Arvind Panagariya",
+    "Y. V. Reddy",
+    "Vijay Kelkar"
    ],
    "a": 1,
-   "e": "Doha will host the 2030 Asian Games; Riyadh is to host the 2034 edition."
+   "e": "Arvind Panagariya chairs the Sixteenth Finance Commission, which recommended retaining the States' vertical share of central taxes at 41 per cent."
   },
   {
-   "q": "The 2026 Winter Olympic Games were held in:",
+   "q": "In the 2026 Assembly elections, who became the first Bharatiya Janata Party Chief Minister of West Bengal?",
    "o": [
-    "Beijing, China",
-    "Milan and Cortina d'Ampezzo, Italy",
-    "PyeongChang, South Korea",
-    "Sapporo, Japan"
+    "Dilip Ghosh",
+    "Suvendu Adhikari",
+    "Sukanta Majumdar",
+    "Mithun Chakraborty"
    ],
    "a": 1,
-   "e": "The Games ran from 6 to 22 February 2026 across Milan, Cortina d'Ampezzo and surrounding venues in northern Italy."
+   "e": "Suvendu Adhikari was sworn in on 9 May 2026 after the BJP won 207 of the 294 seats, ending Trinamool Congress rule since 2011."
+  },
+  {
+   "q": "Who became Chief Minister of Tamil Nadu in May 2026?",
+   "o": [
+    "M. K. Stalin",
+    "Edappadi K. Palaniswami",
+    "C. Joseph Vijay",
+    "Udhayanidhi Stalin"
+   ],
+   "a": 2,
+   "e": "Actor-politician C. Joseph Vijay of the Tamilaga Vettri Kazhagam was sworn in on 10 May 2026 after his party won 108 seats in the 234-member Assembly."
   }
  ]
 }
