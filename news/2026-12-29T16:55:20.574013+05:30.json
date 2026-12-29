@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-29T16:55:20.574013+05:30",
+ "label": "Tuesday, 29 December 2026",
+ "sources": "The Hindu",
+ "news": [
+  {
+   "h": "BJP, RSS philosophy has ruined Adivasis: Kharge",
+   "catch": "Initiating a short-duration discussion in the Rajya Sabha on tribals, the Leader of the Opposition said water, forests and land face the greatest threat in BJP-ruled States with large tribal populations",
+   "why": "How a law is made, and which list or Article it draws its power from.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/bjp-rss-philosophy-has-ruined-adivasis-kharge/article71868196.ece"
+  },
+  {
+   "h": "Is Rahul Gandhi following Modi’s 2014 playbook? | The Hindu Analysis",
+   "catch": "Is Rahul Gandhi being projected today the way Narendra Modi was before the 2014 Lok Sabha election? As the Congress positions Rahul Gandhi as a leading voice of resistance against the BJP, his political image has undergone a transformation following the Bharat Jodo Yatra. But can ideological opposition translate into electoral success?…",
+   "why": "How a law is made, and which list or Article it draws its power from.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/videos/is-rahul-gandhi-following-modis-2014-playbook-the-hindu-analysis/article71868261.ece"
+  },
+  {
+   "h": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
+   "catch": "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases",
+   "why": "Economy: the policy instrument, the body that sets it, and the direction of the number.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "COP31 in Antalya is expected to launch which formal process under the Paris Agreement?",
+   "o": [
+    "the first global stocktake",
+    "the second global stocktake",
+    "the Kyoto second commitment period",
+    "the loss and damage fund"
+   ],
+   "a": 1,
+   "e": "The first global stocktake concluded in 2023; COP31 launches the second, which assesses collective progress towards long-term goals."
+  },
+  {
+   "q": "The mascot of COP31 is:",
+   "o": [
+    "Caretta, a loggerhead turtle",
+    "a flamingo",
+    "an olive branch",
+    "a snow leopard"
+   ],
+   "a": 0,
+   "e": "Caretta, named for the loggerhead turtle that nests on Antalya's beaches, is the mascot of the conference."
+  },
+  {
+   "q": "The pre-COP ministerial meeting held in October 2026, ahead of COP31, took place in:",
+   "o": [
+    "the Pacific, hosted with Fiji, Tuvalu and Australia",
+    "Geneva",
+    "Nairobi",
+    "New York"
+   ],
+   "a": 0,
+   "e": "Fiji, Tuvalu and Australia partnered to host the official pre-COP and leaders' event in the Pacific in October 2026."
+  },
+  {
+   "q": "According to the United Nations, 2026 was a year in which scientists confirmed that the world is on track to:",
+   "o": [
+    "stay within 1.5 degrees Celsius of pre-industrial levels",
+    "exceed the 1.5 degrees Celsius warming threshold",
+    "reverse warming trends",
+    "meet all Paris Agreement targets"
+   ],
+   "a": 1,
+   "e": "The UN noted that 2026 saw catastrophic floods, heatwaves and droughts, with the world on track to exceed the 1.5 degree threshold."
+  },
+  {
+   "q": "Which climate phenomenon was expected to intensify impacts in 2026 and into the COP31 period?",
+   "o": [
+    "La Nina",
+    "El Nino",
+    "the Indian Ocean Dipole",
+    "the North Atlantic Oscillation"
+   ],
+   "a": 1,
+   "e": "A powerful El Nino was expected to intensify climate impacts, compounding an already extreme year."
+  },
+  {
+   "q": "The UN Framework Convention on Climate Change, the parent treaty of the Paris Agreement, was adopted in:",
+   "o": [
+    "1987",
+    "1992",
+    "1997",
+    "2009"
+   ],
+   "a": 1,
+   "e": "The UNFCCC was adopted in 1992 at the Rio Earth Summit; the Paris Agreement was adopted under it in 2015."
+  },
+  {
+   "q": "The Paris Agreement, under which countries submit nationally determined contributions, was adopted in:",
+   "o": [
+    "2009",
+    "2012",
+    "2015",
+    "2019"
+   ],
+   "a": 2,
+   "e": "The Paris Agreement was adopted at COP21 in 2015 and entered into force in 2016."
+  },
+  {
+   "q": "The number of Parties to the UNFCCC is:",
+   "o": [
+    "167",
+    "177",
+    "187",
+    "197"
+   ],
+   "a": 3,
+   "e": "There are 197 Parties to the Convention, which is why COP31 brings together representatives of nearly every country."
+  },
+  {
+   "q": "COP30, held in 2025, took place in:",
+   "o": [
+    "Baku, Azerbaijan",
+    "Belem, Brazil",
+    "Dubai, UAE",
+    "Glasgow, United Kingdom"
+   ],
+   "a": 1,
+   "e": "COP30 was held in Belem, Brazil, in the Amazon; COP29 was in Baku and COP28 in Dubai."
+  },
+  {
+   "q": "Which greenhouse gas contributes the largest share of human-caused warming?",
+   "o": [
+    "Methane",
+    "Carbon dioxide",
+    "Nitrous oxide",
+    "Sulphur hexafluoride"
+   ],
+   "a": 1,
+   "e": "Carbon dioxide, largely from burning fossil fuels, accounts for the largest share of warming, though methane is far more potent per molecule."
+  }
+ ]
+}
