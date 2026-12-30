@@ -1,140 +1,140 @@
 {
- "date": "2026-12-29T16:55:20.574013+05:30",
- "label": "Tuesday, 29 December 2026",
+ "date": "2026-12-30T16:30:24.695339+05:30",
+ "label": "Wednesday, 30 December 2026",
  "sources": "The Hindu",
  "news": [
   {
-   "h": "BJP, RSS philosophy has ruined Adivasis: Kharge",
-   "catch": "Initiating a short-duration discussion in the Rajya Sabha on tribals, the Leader of the Opposition said water, forests and land face the greatest threat in BJP-ruled States with large tribal populations",
-   "why": "How a law is made, and which list or Article it draws its power from.",
+   "h": "Four UTs to have separate Election Commission for local body polls",
+   "catch": "The Election Commission for Union Territories Regulation, 2026, provides for a single Election Commissioner to be appointed by the President",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/bjp-rss-philosophy-has-ruined-adivasis-kharge/article71868196.ece"
+   "url": "https://www.thehindu.com/news/national/four-uts-to-have-separate-election-commission-for-local-body-polls/article71871712.ece"
   },
   {
-   "h": "Is Rahul Gandhi following Modi’s 2014 playbook? | The Hindu Analysis",
-   "catch": "Is Rahul Gandhi being projected today the way Narendra Modi was before the 2014 Lok Sabha election? As the Congress positions Rahul Gandhi as a leading voice of resistance against the BJP, his political image has undergone a transformation following the Bharat Jodo Yatra. But can ideological opposition translate into electoral success?…",
-   "why": "How a law is made, and which list or Article it draws its power from.",
+   "h": "ECI calls for seamless coordination to ensure violence-free Punjab polls",
+   "catch": "The poll body met with Divisional Commissioners, Inspectors General of police, Deputy Inspectors General of police, district election officers, Commissioners of police and Senior Superintendents of police",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/videos/is-rahul-gandhi-following-modis-2014-playbook-the-hindu-analysis/article71868261.ece"
+   "url": "https://www.thehindu.com/news/national/punjab/eci-calls-for-seamless-coordination-to-ensure-violence-free-punjab-polls/article71871800.ece"
   },
   {
-   "h": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
-   "catch": "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases",
-   "why": "Economy: the policy instrument, the body that sets it, and the direction of the number.",
+   "h": "Textile PLI application deadline extended to February 28",
+   "catch": "The scheme seeks to boost domestic manufacturing of man-made fibre (MMF) apparel and fabrics, as well as technical textiles.",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
+   "url": "https://www.thehindu.com/business/textile-pli-application-deadline-extended-to-february-28/article71872099.ece"
   }
  ],
  "quiz": [
   {
-   "q": "COP31 in Antalya is expected to launch which formal process under the Paris Agreement?",
+   "q": "Who took charge as the Chief of Defence Staff in May 2026?",
    "o": [
-    "the first global stocktake",
-    "the second global stocktake",
-    "the Kyoto second commitment period",
-    "the loss and damage fund"
+    "General Dhiraj Seth",
+    "General N. S. Raja Subramani",
+    "Admiral Krishna Swaminathan",
+    "Air Chief Marshal Ashutosh Dixit"
    ],
    "a": 1,
-   "e": "The first global stocktake concluded in 2023; COP31 launches the second, which assesses collective progress towards long-term goals."
+   "e": "General N. S. Raja Subramani became the third CDS on 31 May 2026; General Dhiraj Seth took over as Army chief on 30 June."
   },
   {
-   "q": "The mascot of COP31 is:",
+   "q": "Who was appointed Chief of the Air Staff in October 2026?",
    "o": [
-    "Caretta, a loggerhead turtle",
-    "a flamingo",
-    "an olive branch",
-    "a snow leopard"
-   ],
-   "a": 0,
-   "e": "Caretta, named for the loggerhead turtle that nests on Antalya's beaches, is the mascot of the conference."
-  },
-  {
-   "q": "The pre-COP ministerial meeting held in October 2026, ahead of COP31, took place in:",
-   "o": [
-    "the Pacific, hosted with Fiji, Tuvalu and Australia",
-    "Geneva",
-    "Nairobi",
-    "New York"
-   ],
-   "a": 0,
-   "e": "Fiji, Tuvalu and Australia partnered to host the official pre-COP and leaders' event in the Pacific in October 2026."
-  },
-  {
-   "q": "According to the United Nations, 2026 was a year in which scientists confirmed that the world is on track to:",
-   "o": [
-    "stay within 1.5 degrees Celsius of pre-industrial levels",
-    "exceed the 1.5 degrees Celsius warming threshold",
-    "reverse warming trends",
-    "meet all Paris Agreement targets"
-   ],
-   "a": 1,
-   "e": "The UN noted that 2026 saw catastrophic floods, heatwaves and droughts, with the world on track to exceed the 1.5 degree threshold."
-  },
-  {
-   "q": "Which climate phenomenon was expected to intensify impacts in 2026 and into the COP31 period?",
-   "o": [
-    "La Nina",
-    "El Nino",
-    "the Indian Ocean Dipole",
-    "the North Atlantic Oscillation"
-   ],
-   "a": 1,
-   "e": "A powerful El Nino was expected to intensify climate impacts, compounding an already extreme year."
-  },
-  {
-   "q": "The UN Framework Convention on Climate Change, the parent treaty of the Paris Agreement, was adopted in:",
-   "o": [
-    "1987",
-    "1992",
-    "1997",
-    "2009"
-   ],
-   "a": 1,
-   "e": "The UNFCCC was adopted in 1992 at the Rio Earth Summit; the Paris Agreement was adopted under it in 2015."
-  },
-  {
-   "q": "The Paris Agreement, under which countries submit nationally determined contributions, was adopted in:",
-   "o": [
-    "2009",
-    "2012",
-    "2015",
-    "2019"
+    "Air Chief Marshal A. P. Singh",
+    "Air Chief Marshal V. R. Chaudhari",
+    "Air Chief Marshal Ashutosh Dixit",
+    "Air Marshal R. K. S. Bhadauria"
    ],
    "a": 2,
-   "e": "The Paris Agreement was adopted at COP21 in 2015 and entered into force in 2016."
+   "e": "Air Chief Marshal Ashutosh Dixit took charge as the 29th Chief of the Air Staff on 31 October 2026, succeeding Air Chief Marshal A. P. Singh."
   },
   {
-   "q": "The number of Parties to the UNFCCC is:",
+   "q": "Who is the Chief of the Naval Staff, who took charge on 31 May 2026?",
    "o": [
-    "167",
-    "177",
-    "187",
-    "197"
+    "Admiral Krishna Swaminathan",
+    "Admiral R. Hari Kumar",
+    "Admiral Karambir Singh",
+    "Admiral Dinesh K. Tripathi"
    ],
-   "a": 3,
-   "e": "There are 197 Parties to the Convention, which is why COP31 brings together representatives of nearly every country."
+   "a": 0,
+   "e": "Admiral Krishna Swaminathan took over as the 27th Chief of the Naval Staff on 31 May 2026, the same day as the new CDS."
   },
   {
-   "q": "COP30, held in 2025, took place in:",
+   "q": "Who is the Chief of the Army Staff of India?",
    "o": [
-    "Baku, Azerbaijan",
-    "Belem, Brazil",
-    "Dubai, UAE",
-    "Glasgow, United Kingdom"
+    "General Upendra Dwivedi",
+    "General Manoj Pande",
+    "General Dhiraj Seth",
+    "General M. M. Naravane"
+   ],
+   "a": 2,
+   "e": "General Dhiraj Seth took charge as the 31st Chief of the Army Staff on 30 June 2026."
+  },
+  {
+   "q": "Who is the Chief Justice of India?",
+   "o": [
+    "Justice Sanjiv Khanna",
+    "Justice B. R. Gavai",
+    "Justice Surya Kant",
+    "Justice Hrishikesh Roy"
+   ],
+   "a": 2,
+   "e": "Justice Surya Kant is the 53rd Chief Justice of India, having taken office in November 2025."
+  },
+  {
+   "q": "Who is the Governor of the Reserve Bank of India?",
+   "o": [
+    "Shaktikanta Das",
+    "Sanjay Malhotra",
+    "Urjit Patel",
+    "Michael Patra"
    ],
    "a": 1,
-   "e": "COP30 was held in Belem, Brazil, in the Amazon; COP29 was in Baku and COP28 in Dubai."
+   "e": "Sanjay Malhotra is the 26th Governor of the RBI and chairs the Monetary Policy Committee."
   },
   {
-   "q": "Which greenhouse gas contributes the largest share of human-caused warming?",
+   "q": "Who is the Chief Election Commissioner of India?",
    "o": [
-    "Methane",
-    "Carbon dioxide",
-    "Nitrous oxide",
-    "Sulphur hexafluoride"
+    "Rajiv Kumar",
+    "Gyanesh Kumar",
+    "Sukhbir Singh Sandhu",
+    "Anup Chandra Pandey"
    ],
    "a": 1,
-   "e": "Carbon dioxide, largely from burning fossil fuels, accounts for the largest share of warming, though methane is far more potent per molecule."
+   "e": "Gyanesh Kumar is the 26th Chief Election Commissioner. The Election Commission conducts elections to Parliament, State legislatures and the offices of President and Vice-President."
+  },
+  {
+   "q": "The Sixteenth Finance Commission, whose recommendations were accepted in the 2026-27 Budget, is chaired by:",
+   "o": [
+    "N. K. Singh",
+    "Arvind Panagariya",
+    "Y. V. Reddy",
+    "Vijay Kelkar"
+   ],
+   "a": 1,
+   "e": "Arvind Panagariya chairs the Sixteenth Finance Commission, which recommended retaining the States' vertical share of central taxes at 41 per cent."
+  },
+  {
+   "q": "In the 2026 Assembly elections, who became the first Bharatiya Janata Party Chief Minister of West Bengal?",
+   "o": [
+    "Dilip Ghosh",
+    "Suvendu Adhikari",
+    "Sukanta Majumdar",
+    "Mithun Chakraborty"
+   ],
+   "a": 1,
+   "e": "Suvendu Adhikari was sworn in on 9 May 2026 after the BJP won 207 of the 294 seats, ending Trinamool Congress rule since 2011."
+  },
+  {
+   "q": "Who became Chief Minister of Tamil Nadu in May 2026?",
+   "o": [
+    "M. K. Stalin",
+    "Edappadi K. Palaniswami",
+    "C. Joseph Vijay",
+    "Udhayanidhi Stalin"
+   ],
+   "a": 2,
+   "e": "Actor-politician C. Joseph Vijay of the Tamilaga Vettri Kazhagam was sworn in on 10 May 2026 after his party won 108 seats in the 234-member Assembly."
   }
  ]
 }
