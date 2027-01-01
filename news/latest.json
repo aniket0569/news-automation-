@@ -1,15 +1,8 @@
 {
- "date": "2026-12-31T16:52:01.160940+05:30",
- "label": "Thursday, 31 December 2026",
- "sources": "The Hindu",
+ "date": "2027-01-01T17:04:37.446986+05:30",
+ "label": "Friday, 1 January 2027",
+ "sources": "Indian Express · The Hindu",
  "news": [
-  {
-   "h": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
-   "catch": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
-   "why": "Constitutional law: which Article, which court, and what the ruling changes.",
-   "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece"
-  },
   {
    "h": "BJP donations at ₹2,414 crore in 2025-26, over 18 times those of Congress",
    "catch": "Donations to the BJP fell by over 60% from ₹6,074 crore in 2024-25, the year of the Lok Sabha polls, an analysis of the party's contribution report, made public by the Election Commission of India shows",
@@ -18,11 +11,32 @@
    "url": "https://www.thehindu.com/news/national/bjp-donations-at-2414-crore-in-2025-26-over-18-times-those-of-congress/article71876086.ece"
   },
   {
-   "h": "Delimitation Commission: Rahul Gandhi says ‘Modi, Shah already have report ready’; questions Justice Sharma’s appointment",
-   "catch": "CEC Gyanesh [Kumar] will implement a roadmap designed to ensure a BJP win, the LoP in Lok Sabha claimed",
+   "h": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
+   "catch": "The scandal led to a $5 billion fine against the company, imposed in 2019 by the Federal Trade Commission, the U.S. consumer protection agency",
    "why": "How a law is made, and which list or Article it draws its power from.",
    "src": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece"
+   "url": "https://www.thehindu.com/sci-tech/technology/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal/article71878905.ece"
+  },
+  {
+   "h": "255 iron and steel plants get emission targets; 745 firms under carbon market",
+   "catch": "255 iron and steel plants get emission targets; 745 firms under carbon market",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/"
+  },
+  {
+   "h": "Kerala’s Reporter TV loses Centre’s permission to operate satellite news channel",
+   "catch": "Kerala’s Reporter TV loses Centre’s permission to operate satellite news channel",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
+   "src": "Indian Express",
+   "url": "https://indianexpress.com/article/india/centre-cancels-keralam-reporter-tv-permission-security-clearance-messi-probe-11029482/"
+  },
+  {
+   "h": "ISRO invites proposals to study data from XPoSat mission",
+   "catch": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
+   "why": "A welfare scheme: who funds it, who delivers it, and the eligibility line.",
+   "src": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
   }
  ],
  "quiz": [
